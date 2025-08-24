@@ -1,0 +1,21 @@
+{
+  "type": "module",
+  "name": "data-archive-zypher",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-sns": "^3.873.0",
+    "aws-sdk": "^2.1692.0",
+    "client-s3": "github:aws-sdk/client-s3",
+    "csv-stringify": "^6.6.0",
+    "dotenv": "^17.2.1",
+    "mysql2": "^3.14.3"
+  }
+}
